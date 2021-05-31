@@ -14,6 +14,12 @@
 * cd "to the Urho.Net folder"
 * git pull origin 
 
+### Updating old Urho.Net projects
+If you update Urho.Net , you will also have to update old projects.\
+In order to do that you have to run :\
+**./update-project.sh project-path**\
+On Windows it's **update-project.bat project-path**
+
 ### Getting the demo samples 
 * git clone https://github.com/Urho-Net/Samples.git
 
