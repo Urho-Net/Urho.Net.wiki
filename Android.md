@@ -15,3 +15,7 @@ Adding and referencing Assemblies should be done as follows:
 * The Assemblies should be referenced in the **project_vars.sh** script with the following line\
   `export DOTNET_REFERENCE_DLL=('some_assembly.dll' 'another_assembly.dll')` , see example [referencing Nakama.dll](https://github.com/Urho-Net/Samples/blob/main/NakamaNetworking/script/project_vars.sh#L32)
   
+# Adding Android package dependencies
+Android package dependencies can be added by modifying the **project_vars.sh** script located in the  project scripts folder\
+`export ANDROID_DEPENDENCIES=('dependency 1' 'dependency 2' 'dependency 3' ... )`\
+See example [Google Play services](https://github.com/Urho-Net/Samples/blob/main/Admob/script/project_vars.sh#L46)
