@@ -2,7 +2,7 @@
 
 ### Downloading and installing Urho.Net
 
-* git clone https://github.com/Urho-Net/Urho.Net.git
+* git clone https://github.com/Urho-Net/Urho.Net/tree/dotnet-6.x
 * Make sure that the Urho.Net installation path doesn't contain white spaces.
 * cd Urho.Net
 * ./configure.sh (on Windows it's configure.bat)
@@ -16,11 +16,6 @@
 * cd "to the Urho.Net folder"
 * git pull origin 
 
-### Updating old Urho.Net projects
-If you update Urho.Net , you will also have to update old projects.\
-In order to do that you have to run :\
-**./update-project.sh project-path**\
-On Windows it's **update-project.bat project-path**
 
 ### Getting the demo samples 
 * git clone https://github.com/Urho-Net/Samples.git
