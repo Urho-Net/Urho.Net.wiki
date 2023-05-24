@@ -23,7 +23,7 @@
 
 
 ### Getting the demo samples 
-* git clone https://github.com/Urho-Net/Samples/tree/dotnet-6.x
+* **git clone -b dotnet-6.x https://github.com/Urho-Net/Samples.git**
 
 ### opening and running the FeatureSamples in Visual Studio Code
 * cd Samples
