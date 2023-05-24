@@ -3,8 +3,10 @@
 ### Downloading and installing Urho.Net
 
 * With source code\
+ Contains the native and managed source code of Urho.NET needed only if you want to compile Urho.Net by yourself.\
+ Takes long time to download , not needed for Game development.\
  **git clone --recursive -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git**
-* Without source code , with only precompiled binaries\
+* Without source code , with only precompiled binaries , sufficient for game development.\
  **git clone  -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git**
 * Make sure that the Urho.Net installation path doesn't contain white spaces.
 * cd Urho.Net
