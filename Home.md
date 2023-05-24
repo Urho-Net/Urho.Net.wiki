@@ -2,7 +2,8 @@
 
 ### Downloading and installing Urho.Net
 
-* git clone --recursive  https://github.com/Urho-Net/Urho.Net/tree/dotnet-6.x
+* With source code , git clone --recursive -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git
+* Without source code , git clone  -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git
 * Make sure that the Urho.Net installation path doesn't contain white spaces.
 * cd Urho.Net
 * ./configure.sh (on Windows it's configure.bat)
