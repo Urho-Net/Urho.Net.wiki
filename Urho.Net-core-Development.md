@@ -1,4 +1,7 @@
-## Requirements
+Urho.Net already contains all the necessary binaries ,libraries and runtimes for game development.\
+However there are occasion in which one would want to build it from source 
+ 
+# Requirements
 - Inorder to develop Urho.Net and be able to build from the source, the following must be installed:
   * CMake , preferable the latest, https://cmake.org/download/
   * .NET6 sdk , https://dotnet.microsoft.com/en-us/download/dotnet/6.0
@@ -12,5 +15,52 @@ NDK location should also be added to the **PATH**\
 **ANDROID_SDK_ROOT**='SDK location'\
 **ANDROID_NDK_ROOT**='NDK location'\
 * For Mac and iOS , XCode &  Xcode Command Line Tool , for iOS also a valid Apple developer account.
+* For Windows , currently Visual Studio 2019 
+* for Linux GCC , The GNU Compiler Collection.
+
+
+# Building Urho.Net
+Assumption is that you cloned the repository including the source code \
+**git clone --recursive -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git**
+
+## Building for Windows 
+On windows only , From a PowerShell window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_windows.ps1 `\
+This will build both the native and managed Windows parts and will overwrite the old ones in the installation folder
+
+## Building for Linux 
+On Linux only , open Terminal window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_linux.sh`\
+This will build both the native and managed Linux parts and will overwrite the old ones in the installation folder
+
+## Building for macOS 
+On Mac only , open Terminal window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_macos.sh`\
+This will build both the native and managed macOS parts and will overwrite the old ones in the installation folder
+
+## Building for iOS
+On Mac only , open Terminal window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_ios.sh`\
+This will build both the native and managed iOS parts and will overwrite the old ones in the installation folder\
+It will build both GLES and Metal backends support (Urho.Net support Metal on iOS)
+
+
+## Building for Android
+### On Windows
+From a PowerShell window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_android_libs.ps1 `\
+This will build both the native and managed Android parts and will overwrite the old ones in the installation folder
+
+### On Linux and Mac
+Open Terminal window , go to the **Urho.Net** folder\
+`./Source/script/build_install_urhonet_android_libs.sh `\
+This will build both the native and managed Android parts and will overwrite the old ones in the installation folder
+
+
+
+
+
+
+
 
 
