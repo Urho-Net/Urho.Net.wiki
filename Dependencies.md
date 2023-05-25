@@ -13,6 +13,7 @@
 # <u> iOS Dependencies </u>
 - CMake
 - XCode
+- Xcode Command Line Tools
 - Valid Apple developer account
 - ios-deploy , `brew install ios-deploy`
 
