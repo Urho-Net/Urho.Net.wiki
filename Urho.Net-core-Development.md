@@ -56,7 +56,14 @@ Open Terminal window , go to the **Urho.Net** folder\
 `./Source/script/build_install_urhonet_android_libs.sh `\
 This will build both the native and managed Android parts and will overwrite the old ones in the installation folder
 
-
+# Auto Generating of Bindings
+Binding generation is required in case of addition of new native Components\
+That require exporting native API's to the managed part of Urho.Net.\
+Or addition of new API's to existing components.\
+Unfortunately auto generation of bindings is only possible on Mac.\
+Open Terminal window , go to the **Urho.Net** folder\
+`./Source/script/make_csharp_bindings.sh `\
+This will generate both the native and managed part of the bindings.
 
 
 
