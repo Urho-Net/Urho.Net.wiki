@@ -57,7 +57,7 @@ Open Terminal window , go to the **Urho.Net** folder\
 This will build both the native and managed Android parts and will overwrite the old ones in the installation folder
 
 # Auto Generating of Bindings
-Binding generation is required in case of addition of new native Components\
+Bindings generation is required in case of addition of new native Components\
 That require exporting native API's to the managed part of Urho.Net.\
 Or addition of new API's to existing components.\
 Unfortunately auto generation of bindings is only possible on Mac.\
