@@ -1,5 +1,5 @@
 Urho.Net already contains all the necessary binaries ,libraries and runtimes for game development.\
-However there are occasion in which one would want to build it from source 
+However there are occasions in which one would want to build it from source 
  
 # Requirements
 - Inorder to develop Urho.Net and be able to build from the source, the following must be installed:
