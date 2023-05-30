@@ -21,7 +21,8 @@ NDK location should also be added to the **PATH**\
 
 # Building Urho.Net
 Assumption is that you cloned the repository including the source code \
-**git clone --recursive -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git**
+**git clone --recursive -b dotnet-6.x https://github.com/Urho-Net/Urho.Net.git** \
+**git submodule update**
 
 ## Building for Windows 
 On windows only , From a PowerShell window , go to the **Urho.Net** folder\
