@@ -5,7 +5,7 @@ However there are occasions in which one would want to build it from source
 - Inorder to develop Urho.Net and be able to build from the source, the following must be installed:
   * CMake , preferable the latest, https://cmake.org/download/
   * .NET6 sdk , https://dotnet.microsoft.com/en-us/download/dotnet/6.0
-  * Mono sdk - https://www.mono-project.com/download/stable/
+  * Mono latest sdk, at this present time 6.12.0 - https://www.mono-project.com/download/stable/
   * Android SDK and NDK , https://developer.android.com/studio \
 Environment variables should be added pointing to the SDK and NDK location\
 NDK location should also be added to the **PATH**\
@@ -14,6 +14,7 @@ NDK location should also be added to the **PATH**\
 **ANDROID_HOME**='SDK location'\
 **ANDROID_SDK_ROOT**='SDK location'\
 **ANDROID_NDK_ROOT**='NDK location'\
+**JAVA_HOME**='Java SDK location'
 * For Mac and iOS , XCode &  Xcode Command Line Tool , for iOS also a valid Apple developer account.
 * For Windows , currently Visual Studio 2019 
 * for Linux GCC , The GNU Compiler Collection.
